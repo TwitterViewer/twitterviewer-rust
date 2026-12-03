@@ -1,0 +1,26 @@
+[package]
+name = "twitterviewer"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Official async Rust client for the TwitterViewer API: read public X (Twitter) posts, threads, profiles and replies as JSON, Markdown, text or PDF."
+authors = ["TwitterViewer <support@twitterviewer.ai>"]
+license = "MIT"
+homepage = "https://twitterviewer.ai"
+repository = "https://github.com/TwitterViewer/twitterviewer-rust"
+documentation = "https://docs.rs/twitterviewer"
+readme = "README.md"
+keywords = ["twitter", "x", "api-client", "markdown", "ai-agents"]
+categories = ["api-bindings", "web-programming::http-client", "asynchronous"]
+exclude = [".github/", ".gitignore"]
+
+[dependencies]
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "http2", "query", "system-proxy"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["time"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+wiremock = "0.6"
