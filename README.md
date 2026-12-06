@@ -2,7 +2,7 @@
 
 Official async Rust client for the [TwitterViewer API](https://twitterviewer.ai/docs/api): read public X (Twitter) posts, threads, profiles and replies as JSON, Markdown, text or PDF. All access is read-only. TwitterViewer is an independent service, not the official X API.
 
-**Just want to read X in a browser?** [twitterviewer.app](https://twitterviewer.app) is the TwitterViewer web app: paste a post link or @username to read public X posts, threads, replies and profiles, no X account needed. [twitterviewer.ai](https://twitterviewer.ai) is the developer API that this SDK calls.
+**Just want to read X in a browser?** [TwitterViewer.app](https://twitterviewer.app) is the TwitterViewer web app: paste a post link or @username to read public X posts, threads, replies and profiles, no X account needed. [twitterviewer.ai](https://twitterviewer.ai) is the developer API that this SDK calls.
 
 Built on `reqwest` with rustls; runs on Tokio. Minimum Rust version: 1.85.
 
